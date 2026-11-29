@@ -1,0 +1,7 @@
+note,provider_id,state,code,paid,claim_lines,paid_per_line,x_state_median,x_nat_median,trips_per_pm,excess_vs_state,n_flags,flags_hit
+SYNTHETIC - not a real provider,PROV-5252,STATE_A,NEMT_TRIP_B,13674094.55,32323,423.045,7.071,7.463,8.047,11740392.864,2,price_high_vs_state;price_high_vs_national
+SYNTHETIC - not a real provider,PROV-5206,STATE_E,NEMT_TRIP_A,5260137.39,8496,619.131,9.193,10.758,6.958,4687946.212,2,price_high_vs_state;price_high_vs_national
+SYNTHETIC - not a real provider,PROV-5246,STATE_E,NEMT_TRIP_B,3499431.73,8159,428.904,7.086,7.566,5.131,3005549.032,2,price_high_vs_state;price_high_vs_national
+SYNTHETIC - not a real provider,PROV-5126,STATE_E,NEMT_TRIP_A,1827656.85,4804,380.445,5.649,6.611,4.177,1504115.605,2,price_high_vs_state;price_high_vs_national
+SYNTHETIC - not a real provider,PROV-5044,STATE_B,NEMT_TRIP_B,1564839.8,5132,304.918,5.872,5.379,4.546,1298366.579,2,price_high_vs_state;price_high_vs_national
+SYNTHETIC - not a real provider,PROV-5080,STATE_B,NEMT_TRIP_A,1247344.51,2146,581.242,12.789,10.1,6.9,1149812.689,2,price_high_vs_state;price_high_vs_national

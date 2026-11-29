@@ -1,0 +1,6 @@
+note,provider_id,paid,claim_lines,patient_months,lines_per_pm,x_peer_median,rank,robust_z,min_month_rate,max_month_rate,months_billed
+SYNTHETIC - not a real provider,PROV-2036,3427434.26,25893,6315,4.1,3.923,1.0,45.496,3.936,4.387,12
+SYNTHETIC - not a real provider,PROV-2007,5037815.43,35117,8647,4.061,3.885,2.0,44.914,3.713,4.465,12
+SYNTHETIC - not a real provider,PROV-2095,15259545.86,112205,30920,3.629,3.472,3.0,38.476,3.344,4.007,12
+SYNTHETIC - not a real provider,PROV-2050,14642825.49,101065,29792,3.392,3.245,4.0,34.954,3.127,3.579,12
+SYNTHETIC - not a real provider,PROV-2029,4913323.2,31005,9296,3.335,3.191,5.0,34.104,2.988,3.564,12

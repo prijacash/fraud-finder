@@ -1,0 +1,15 @@
+note,provider_id,state,provider_type,product_paid,patients,product_sqcm,max_area_sqcm,product_to_area,area_ratio_rank,paid_per_patient_pct_nat,n_flags,flags_hit
+SYNTHETIC - not a real provider,PROV-0132,STATE_E,Nurse Practitioner,4773851.91,118,47323,19050,2.484,13.0,0.932,5,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;product_dominant_share;sudden_onset
+SYNTHETIC - not a real provider,PROV-0290,STATE_A,Family Practice,11008051.99,54,44021,10925,4.029,3.0,0.997,4,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;sudden_onset
+SYNTHETIC - not a real provider,PROV-0275,STATE_E,Family Practice,3267759.76,60,47745,12150,3.93,4.0,0.976,4,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;product_dominant_share
+SYNTHETIC - not a real provider,PROV-0309,STATE_D,Podiatry,3740884.82,86,38411,10575,3.632,8.0,0.942,4,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;product_dominant_share
+SYNTHETIC - not a real provider,PROV-0045,STATE_F,General Surgery,8150493.85,176,108825,38850,2.801,10.0,0.955,4,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;product_dominant_share
+SYNTHETIC - not a real provider,PROV-0243,STATE_D,Podiatry,9363940.36,187,70416,27725,2.54,11.0,0.966,4,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top;product_dominant_share
+SYNTHETIC - not a real provider,PROV-0370,STATE_F,Family Practice,13734853.75,64,70180,16100,4.359,1.0,1.0,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0311,STATE_C,Podiatry,5037103.61,98,53212,12375,4.3,2.0,0.971,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0104,STATE_D,Podiatry,7708659.36,129,46086,11850,3.889,5.0,0.989,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0066,STATE_F,General Surgery,2629897.34,48,33308,9075,3.67,6.0,0.979,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0143,STATE_C,General Surgery,10326661.34,137,65612,20200,3.248,9.0,0.995,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0155,STATE_E,Nurse Practitioner,2680065.46,48,14850,5900,2.517,12.0,0.984,3,area_ratio_high;paid_per_pt_top_nat_and_state;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0315,STATE_B,General Surgery,3066178.32,122,59652,16300,3.66,7.0,0.766,2,area_ratio_high;sqcm_per_pt_top
+SYNTHETIC - not a real provider,PROV-0307,STATE_B,Nurse Practitioner,2884220.5,141,33150,16325,2.031,14.0,0.626,2,area_ratio_high;sqcm_per_pt_top

@@ -1,0 +1,9 @@
+note,provider_id,state,paid,patients,tests_per_patient,tpp_x_median,tpp_robust_z_state,medicare_to_clia_volume,growth,n_flags,flags_hit
+SYNTHETIC - not a real provider,PROV-1166,STATE_F,11001724.82,12554,38.109,6.039,15.383,27.916,9.388,6,tests_per_pt_top;risk_adj_pay_top;medicare_far_above_clia_volume;multi_fold_growth;pathogen_panels_dominant;same_panel_most_pts
+SYNTHETIC - not a real provider,PROV-1107,STATE_F,15573201.12,10810,27.624,4.377,10.364,0.696,8.676,5,tests_per_pt_top;risk_adj_pay_top;multi_fold_growth;pathogen_panels_dominant;same_panel_most_pts
+SYNTHETIC - not a real provider,PROV-1155,STATE_B,8261408.84,8627,26.863,4.257,11.266,22.173,9.544,5,tests_per_pt_top;risk_adj_pay_top;medicare_far_above_clia_volume;multi_fold_growth;pathogen_panels_dominant
+SYNTHETIC - not a real provider,PROV-1263,STATE_A,2774131.24,1803,42.791,6.78,23.865,22.546,1.005,5,tests_per_pt_top;risk_adj_pay_top;medicare_far_above_clia_volume;pathogen_panels_dominant;same_panel_most_pts
+SYNTHETIC - not a real provider,PROV-1040,STATE_C,2140981.4,1965,22.395,3.549,6.399,0.192,11.995,5,tests_per_pt_top;risk_adj_pay_top;multi_fold_growth;pathogen_panels_dominant;same_panel_most_pts
+SYNTHETIC - not a real provider,PROV-1124,STATE_A,1735042.23,1300,33.842,5.362,18.047,29.888,8.821,5,tests_per_pt_top;risk_adj_pay_top;medicare_far_above_clia_volume;multi_fold_growth;pathogen_panels_dominant
+SYNTHETIC - not a real provider,PROV-1141,STATE_C,5660791.45,4644,32.372,5.13,10.494,0.899,1.239,4,tests_per_pt_top;risk_adj_pay_top;pathogen_panels_dominant;same_panel_most_pts
+SYNTHETIC - not a real provider,PROV-1148,STATE_B,2511419.85,1720,34.431,5.456,15.314,0.194,0.863,3,tests_per_pt_top;risk_adj_pay_top;pathogen_panels_dominant
